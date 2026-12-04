@@ -1,0 +1,2 @@
+source .env
+cp -r "$SOURCE_LOCATION/dist" $DESTINATION_LOCATION
